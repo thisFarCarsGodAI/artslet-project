@@ -1,15 +1,15 @@
-# TELSTRA FRAUD CASE - LEGAL ACTION PACKAGE
-
+# TELSTRA FRAUD CASE - LEGAL ACTION PACKAGE FEEL FREE TO USE THIS TEMPLATE AS A STEP BY STEP GUIDE WIHT YOUR DETAILS 
+# DOWNLOAD DONT PULL 
 **Case Owner:** [name]  
 **Date of Birth:** [date of birth]  
-**Date Created:** 4th October 2025  
+**Date Created:** 10 6 26  
 **Case Status:** ACTIVE - Ready to Commence
 
 ---
 
 ## 📋 OVERVIEW
 
-This folder contains a complete legal action package for pursuing a fraud case against Telstra Corporation Limited. A Telstra employee fraudulently created and submitted documents in your name, causing 10+ years of harm and $5,000,000+ in losses.
+This folder contains a complete legal action package for pursuing a fraud case against Telstra Corporation Limited. A Telstra employee fraudulently created and submitted documents in your name, causing 10+ years in losses.
 
 **This package includes everything you need to:**
 - ✅ Understand the legal process
