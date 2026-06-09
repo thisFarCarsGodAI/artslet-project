@@ -32,7 +32,7 @@
 
 **Duration of Offence:** 10+ years (ongoing)
 
-**Suspect:** Mathew Williams employee of Telstra Corporation Limited
+**Suspect:** M W employee of Telstra Corporation Limited (signature retrieval decipt techniques eg legal document theft ect..)
 
 ---
 
@@ -43,7 +43,7 @@
 I am reporting serious fraud and identity theft committed by an employee of Telstra Corporation Limited (ACN 051 775 556).
 
 **The Crime:**
-Approximately 10 or more years ago, Mathew Williams (believed to be a Telstra employee) created and submitted fraudulent documents to Telstra, purporting to be written and signed by me. These documents were entirely fabricated - I did not write them, sign them, authorize them, or have any knowledge of them.
+Approximately 10 or more years ago, M W (believed to be a Telstra employee) created and submitted fraudulent documents to Telstra, purporting to be written and signed by me. These documents were entirely fabricated - I did not write them, sign them, authorize them, or have any knowledge of them.
 
 **How I Know It's Fraud:**
 1. I never wrote or signed these documents
@@ -104,7 +104,7 @@ The fraudulent documents appear to be structured in a way that creates a self-pe
 - Feelings of helplessness
 - Identity crisis from false categorization
 - Ongoing distress
-- Blamed for actions carried out by Mathew Williams and other unknown persons
+- Blamed for actions carried out by M W and other unknown persons
 
 ---
 
@@ -136,7 +136,7 @@ The fraudulent documents appear to be structured in a way that creates a self-pe
 
 ## SUSPECT INFORMATION
 
-**Suspect Identity:** Mathew Williams
+**Suspect Identity:** M W
 
 **What I Know About the Suspect:**
 - Employee or representative of Telstra Corporation Limited
@@ -237,11 +237,11 @@ The suspect has committed the following criminal offences:
 
 **Section 134.1 - Obtaining Property by Deception**
 - Maximum penalty: 10 years imprisonment
-- The suspect obtained access to my account through fraudulent documents
+- The suspect may have obtained financial advantage through this fraud by means of re-routing the data flow from myself to himself, thus bypassing me, giving people the belief that they were communicating/messaging me and deceiving them with replies believed to be from myself.
 
 **Section 134.2 - Obtaining Financial Advantage by Deception**
 - Maximum penalty: 10 years imprisonment
-- The suspect may have obtained financial advantage through this fraud
+- The suspect may have obtained financial advantage through this fraud by means of re-routing the data flow from myself to himself, thus bypassing me, giving people the belief that they were communicating/messaging me and deceiving them with replies believed to be from myself.
 
 **Section 135.1 - General Dishonesty**
 - Maximum penalty: 10 years imprisonment
